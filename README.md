@@ -41,7 +41,7 @@ ranges and the SAP connection name must be adapted to your workbook.
 | `dividir-celula-em-linhas.bas` | `extraircaracternovalinha` | for the first 1000 rows, splits cells of column B at `/` and inserts a row for the second part |
 | `remover-acentos-e-espacos.bas` | `extraçao` | removes accents, spaces and changes capitalisation in column B (one variant uppercases everything, another capitalises each word) |
 | `po-item-por-container.bas` | `Po_Linha` | for each container on sheet `FUP CNTR`, gathers the matching PO/item pairs from `Sheet1` into a single cell |
-| `abrir-sap-e-executar.bas` | `main`, `SAP`, `fecharSAP` + helpers | template: `main` turns off alerts/screen updating, calls your macros, then saves and quits Excel; `SAP` opens SAP Logon if needed, connects to the system set in `sSAPConnectionName` and runs the recorded script; `fecharSAP` ends `saplogon.exe`; helpers find the user's SharePoint folder and the active `SAPLMEGUI` (purchase order) screen |
+| `abrir-sap-e-executar.bas` | `main`, `SAP`, `fecharSAP` + helpers | template: `main` turns off alerts/screen updating, calls your macros, then saves and quits Excel; `SAP` opens SAP Logon if needed, connects to the system set in `sSAPConnectionName` (replace the placeholder `NOME_DA_CONEXAO_SAP` with the connection name shown in SAP Logon) and runs the recorded script; `fecharSAP` ends `saplogon.exe`; helpers find the user's SharePoint folder and the active `SAPLMEGUI` (purchase order) screen |
 | `sap-gui-scripting.vbs` | — | attaches to the running SAP GUI session (start of any recorded SAP script) |
 
 SAP macros need **SAP GUI scripting** enabled on both the client and the server.

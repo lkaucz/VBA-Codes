@@ -1,5 +1,5 @@
 '======================================= Variáveis Globais e Constantes =======================================
-Private Const sSAPConnectionName = "01 : RP1 - AKSO S/4 HANA 2020 Production System"
+Private Const sSAPConnectionName = "NOME_DA_CONEXAO_SAP"   'nome da conexão exatamente como aparece no SAP Logon
 Sub main()
 
     Dim st As Double, en As Double, re As Double
@@ -37,7 +37,7 @@ Private Sub SAP()
     Dim WScript
      
     Set oSAPApp = getSAPApp                         'Abre o SAP
-    Set oSAPConnection = getSAPConnection(oSAPApp)  'Conecta ao servidor desejado (no caso, RP1)
+    Set oSAPConnection = getSAPConnection(oSAPApp)  'Conecta ao servidor desejado (definido em sSAPConnectionName)
     Set session = oSAPConnection.Children(0)    'Define sessão do SAP
     
     If IsObject(WScript) Then
