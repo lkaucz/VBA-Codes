@@ -1,0 +1,3 @@
+# Show the files as VBA / VBScript on GitHub
+*.bas linguist-language=VBA
+*.vbs linguist-language=VBScript
